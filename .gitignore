@@ -9,7 +9,13 @@ production/bin/
 production/tmp/
 production/runtime/
 production/renders/
-production/assets/
+production/assets/*
+!production/assets/chapters.ffmeta
+!production/assets/audio/
+production/assets/audio/*
+!production/assets/audio/*.srt
+!production/assets/audio/*.ass
+production/previews/
 production/qa/
 production/deliverables/
 production/blender/
