@@ -1,0 +1,38 @@
+[Script Info]
+Title: 山河初定  /  普通话旁白
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,Songti SC,96,&H00EDFAFF,&H00EDFAFF,&H3E11100E,&H65090705,-1,0,0,0,100,100,3,0,1,3.6,3.4,2,180,180,126,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.52,0:00:05.56,Main,,0,0,0,,{\blur0.85}在南京，要看六百多年前的皇宫，
+Dialogue: 0,0:00:05.60,0:00:07.68,Main,,0,0,0,,{\blur0.85}得先低下头来。
+Dialogue: 0,0:00:07.97,0:00:10.35,Main,,0,0,0,,{\blur0.85}一座大殿的分量，
+Dialogue: 0,0:00:10.39,0:00:13.18,Main,,0,0,0,,{\blur0.85}就落在这样的石础上。
+Dialogue: 0,0:00:15.22,0:00:17.52,Main,,0,0,0,,{\blur0.85}大明洪武二十八年，
+Dialogue: 0,0:00:17.56,0:00:21.47,Main,,0,0,0,,{\blur0.85}应天府，天刚蒙蒙亮。
+Dialogue: 0,0:00:21.60,0:00:26.60,Main,,0,0,0,,{\blur0.85}午门外，朝臣们整了整衣冠。
+Dialogue: 0,0:00:27.81,0:00:30.93,Main,,0,0,0,,{\blur0.85}文官们避开正中的御道，
+Dialogue: 0,0:00:30.97,0:00:33.72,Main,,0,0,0,,{\blur0.85}从东掖门入宫。
+Dialogue: 0,0:00:35.22,0:00:38.72,Main,,0,0,0,,{\blur0.85}出了门洞，迎面是五座石桥。
+Dialogue: 0,0:00:40.85,0:00:44.06,Main,,0,0,0,,{\blur0.85}谁走哪一座，也有规矩。
+Dialogue: 0,0:00:47.68,0:00:51.22,Main,,0,0,0,,{\blur0.85}过了桥，沿着石板路往北，
+Dialogue: 0,0:00:51.27,0:00:53.85,Main,,0,0,0,,{\blur0.85}绕到奉天门东侧。
+Dialogue: 0,0:00:54.56,0:00:58.43,Main,,0,0,0,,{\blur0.85}从角门望进去，那就是奉天殿。
+Dialogue: 0,0:01:01.31,0:01:05.97,Main,,0,0,0,,{\blur0.85}殿前，文武百官按品级列班。
+Dialogue: 0,0:01:07.10,0:01:11.72,Main,,0,0,0,,{\blur0.85}刚才还听得见的脚步声，渐渐停了。
+Dialogue: 0,0:01:15.18,0:01:18.06,Main,,0,0,0,,{\blur0.85}从柱头往上，
+Dialogue: 0,0:01:18.10,0:01:24.14,Main,,0,0,0,,{\blur0.85}斗拱一层层地伸出去，托住了屋檐。
+Dialogue: 0,0:01:26.47,0:01:30.18,Main,,0,0,0,,{\blur0.85}奉天、华盖、谨身三座大殿，
+Dialogue: 0,0:01:30.22,0:01:33.77,Main,,0,0,0,,{\blur0.85}就这样排在一条线上。
+Dialogue: 0,0:01:35.06,0:01:37.18,Main,,0,0,0,,{\blur0.85}百官都到了。
+Dialogue: 0,0:01:37.22,0:01:41.89,Main,,0,0,0,,{\blur0.85}正中那条路，还是空的。
+Dialogue: 0,0:01:43.81,0:01:48.02,Main,,0,0,0,,{\blur0.85}今天，从这片殿庭穿过的，
+Dialogue: 0,0:01:48.06,0:01:51.77,Main,,0,0,0,,{\blur0.85}是南京的中山东路。
+Dialogue: 0,0:01:52.31,0:01:56.89,Main,,0,0,0,,{\blur0.85}石头上，只剩下一片银杏叶的分量。
