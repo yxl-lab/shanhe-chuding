@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141411">
+  <title>山河初定 · 南京明故宫三维历史短片</title>
+  <meta name="description" content="从一方石础回到洪武二十八年前后的南京。观看 150 秒三维历史短片，拆解八组同机位画面，浏览概念图并下载开放的 Blender 工程。">
+  <meta property="og:title" content="山河初定 · The Dawn of a Dynasty">
+  <meta property="og:type" content="video.movie">
+  <meta property="og:description" content="跟随入朝的官员，走进六百多年前的南京明故宫。">
+  <meta property="og:url" content="https://yxl-lab.github.io/shanhe-chuding/">
+  <meta property="og:image" content="https://yxl-lab.github.io/shanhe-chuding/media/poster.jpg">
+  <link rel="canonical" href="https://yxl-lab.github.io/shanhe-chuding/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="media/poster.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="dl" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" stroke="none" fill="currentColor"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.58.1.8-.25.8-.56v-2.2c-3.25.69-3.93-1.38-3.93-1.38-.52-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.18.09 1.8 1.22 1.8 1.22 1.04 1.78 2.73 1.26 3.4.96.1-.76.4-1.27.74-1.56-2.59-.3-5.32-1.3-5.32-5.78 0-1.28.46-2.33 1.2-3.15-.12-.3-.52-1.49.12-3.1 0 0 .98-.32 3.22 1.2a11.4 11.4 0 0 1 5.86 0c2.24-1.52 3.22-1.2 3.22-1.2.64 1.61.24 2.8.12 3.1.74.82 1.2 1.87 1.2 3.15 0 4.49-2.74 5.47-5.35 5.77.42.36.8 1.08.8 2.18v3.21c0 .31.21.67.81.56A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+</svg>
+<main>
+<section class="hero" id="home" aria-label="山河初定">
+  <video id="sky" muted playsinline loop preload="none" poster="media/poster.jpg" aria-hidden="true"></video>
+  <header>
+    <a class="brand" href="#home" aria-label="山河初定首页"><img src="mark.svg" alt="">YXL LAB</a>
+    <nav aria-label="主导航" id="nav">
+      <a href="#home">影片</a><a href="#shots">镜头对照</a><a href="#album">创作影集</a><a href="#project">开源工程</a>
+    </nav>
+    <a class="github" href="https://github.com/yxl-lab/shanhe-chuding"><svg><use href="#git"/></svg>GitHub <svg><use href="#go"/></svg></a>
+    <button id="hamburger" type="button" aria-label="导航菜单" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+  </header>
+  <div class="title">
+    <h1>山河初定<span aria-hidden="true">金陵</span></h1>
+    <div class="english" lang="en">The Dawn of a Dynasty</div>
+    <div class="actions">
+      <a class="primary" href="#watch"><svg><use href="#play"/></svg>播放正片<time>02:30</time></a>
+      <a class="secondary" href="https://github.com/yxl-lab/shanhe-chuding/releases/download/v8.0.0/shanhe-4k-zh.mp4"><svg><use href="#dl"/></svg>下载 4K</a>
+    </div>
+  </div>
+  <div class="hem">
+    <div class="place">南京明故宫<span></span>三维历史短片</div>
+    <a class="next" href="#shots" aria-label="向下浏览镜头对照"><svg><use href="#arr"/></svg></a>
+    <div class="motion"><span class="track"><i></i></span><button id="motion" class="circle" aria-label="播放背景动画"><svg><use href="#play"/></svg></button></div>
+  </div>
+</section>
+<noscript><a href="media/film.mp4">播放《山河初定》正片</a> · <a href="https://github.com/yxl-lab/shanhe-chuding#readme">浏览全部影集与工程</a></noscript>
+<section id="shots" class="dark">
+ <div class="wrap">
+  <div class="heading">
+   <div><p class="index">01 <b></b> Behind the frame</p><h2>从灰模到成片</h2></div>
+   <p class="intro">“在南京，要看六百多年前的皇宫，得先低下头来。”<br>从遗址上的一方石础，到晨光里的奉天殿。拖动分界线，看看同一机位下，光线如何落在石、木与琉璃上。</p>
+  </div>
+  <div class="switchrow">
+    <div class="tabs" id="passes" aria-label="对照通道"></div>
+    <a href="#album-20" class="under"><svg><use href="#play"/></svg>全片对照</a>
+  </div>
+  <div id="split" style="--cut:42%">
+    <img id="finished" src="stills/film_06.jpg" alt="奉天殿定版画面" loading="lazy">
+    <img id="before" src="stills/solid_06.jpg" alt="奉天殿灰模" loading="lazy">
+    <span class="tag" id="mode">灰模</span><span class="tag right">成片</span>
+    <div class="line"><i><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></i></div>
+    <input aria-label="调节两幅画面的分界线" type="range" min="0" max="100" value="42" id="divider">
+  </div>
+  <div class="legend">
+   <div><time id="at"></time><strong id="view"></strong></div>
+   <a id="jump" href="#watch-82.5" class="under">从这里播放<svg><use href="#arr"/></svg></a>
+  </div>
+  <div id="angles" aria-label="切换机位"></div>
+ </div>
+</section>
+<section id="album">
+  <div class="wrap">
+    <div class="heading">
+      <div><p class="index">02 <b></b> Visual archive</p><h2>创作影集</h2></div>
+      <a class="under" href="https://github.com/yxl-lab/shanhe-chuding/releases/download/v8.0.0/shanhe-album-20.zip"><svg><use href="#dl"/></svg>下载全部 20 件 <small>ZIP · 118 MB</small></a>
+    </div>
+    <div id="groups" class="tabs" aria-label="影集分类"></div>
+    <div id="grid"></div>
+  </div>
+</section>
+<section id="project" class="dark">
+ <div class="wrap">
+  <div class="heading">
+    <div><p class="index">03 <b></b> Open project</p><h2>把宫城带回 Blender</h2></div>
+    <p class="intro">以南京明故宫遗址与文献为依据，推演洪武二十八年前后的应天府。主场景保留了两台摄影机、人物骨架和烘焙水面。定版影片另经 Metal 渲染与合成，直接在 Blender 中渲染时，光色会有差别。</p>
+  </div>
+  <div class="links">
+    <a href="https://github.com/yxl-lab/shanhe-chuding/releases/download/v8.0.0/shanhe-blender-v8.zip"><strong>Blender 工程</strong><span>主场景、角色与流体源文件</span><small>ZIP · 679 MB</small><svg><use href="#dl"/></svg></a>
+    <a href="https://github.com/yxl-lab/shanhe-chuding/releases/download/v8.0.0/shanhe-inputs-v8.zip"><strong>制作素材包</strong><span>渲染管线所需输入文件</span><small>ZIP · 238 MB</small><svg><use href="#dl"/></svg></a>
+    <a href="https://github.com/yxl-lab/shanhe-chuding/tree/main/production"><strong>源码与制作说明</strong><span>镜头、渲染、音轨与合片</span><small>GitHub</small><svg><use href="#go"/></svg></a>
+    <a href="https://github.com/yxl-lab/shanhe-chuding/blob/main/production/research/evidence.md"><strong>历史与空间依据</strong><span>史料、遗址与艺术推演</span><small>GitHub</small><svg><use href="#go"/></svg></a>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">
+ <a href="#home" class="brand"><img src="mark.svg" alt="">YXL LAB</a>
+ <span>© 2026 yxl-lab　<a href="https://github.com/yxl-lab/shanhe-chuding/blob/main/LICENSE">MIT</a>　<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a>　<a href="https://github.com/yxl-lab/shanhe-chuding/blob/main/production/research/rights.md">素材署名</a></span>
+ <a class="top" href="#home">回到顶部<svg><use href="#arr"/></svg></a>
+</div></footer>
+<dialog id="viewer" aria-labelledby="caption">
+ <div class="viewerbar"><h3 id="caption"></h3><a id="save" class="under"><svg><use href="#dl"/></svg><span>下载原图</span></a><button class="circle close" aria-label="关闭"><svg><use href="#x"/></svg></button></div>
+ <div id="stage"></div>
+ <div id="controls"></div>
+</dialog>
+</body></html>
